@@ -1,3 +1,4 @@
+# Servo mod for parachute
 This softmod is base on the Disco4g softmod thank Mac for his work make this possible!
 I make this servo mod for my disco parachute. 
 
