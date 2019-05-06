@@ -6,6 +6,9 @@ The servo would trigger automatically after disco shut down, or control by the S
 
 ### The hardware you need are:
  a Nodemcu(the pin D4 is for servo output,and you need Arduino to flash the Nodemcu), 
+
  a servo, 
+
  a small Li-Po batter(200mah-400mah for 1-2 hour duration, this make the parachute an independent system from disco),
+ 
  a parachute and the launcher
