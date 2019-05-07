@@ -22,7 +22,8 @@ I make this servo mod for my disco parachute.
  Battery connect to pin Vin and GND. Servo connect to pin D4 V3.3 and GND. So easy!!
 
 ### How to install the software:
- 1. Flash the Nodemcu with Arduino, don't forget to change the STASSID to your Disco's ssid!
+ 1. Flash the Nodemcu with Arduino, don't forget to change the STASSID to your Disco's ssid in the file 
+    wifi_web_udp_servo.ino!
  2. Turn on Disco and Nodemcu, check if nodemcu connect to the Disco's hotspot. mark the Nodemcu's IP address(use an 
     android phone to connect to Disco's hotspot, scan the IP address with APP like "network utilities". Alternative you 
     can do this on PC with similar software)
