@@ -18,11 +18,13 @@ Totally all the thing I buy is 238+105+20+15=378RMB
 For people out of China , I think they have to make the parachute and the launcher themselves.
 
 https://item.taobao.com/item.htm?spm=a1z0k.7386009.0.d4919233.112e1267mwLHXX&id=572991047809&_u=t2dmg8j26111
+
 The box of launcher is just the same one, mine is 9.1*6.7*5.4cm, alternative you can by the small one 8.3*6.3*5.1cm
 
 A servo with metal gear
 
 https://detail.tmall.com/item.htm?spm=a230r.1.14.53.474c2938aJiD4v&id=38425302310&ns=1&abbucket=18&skuId=3191097167385 
+
 The elastic band like this
 
 An empty 1.25L or bigger cola bottle
