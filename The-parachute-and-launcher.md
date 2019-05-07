@@ -18,13 +18,11 @@ Totally all the thing I buy is 238+105+20+15=378RMB
 For people out of China , I think they have to make the parachute and the launcher themselves.
 
 https://item.taobao.com/item.htm?spm=a1z0k.7386009.0.d4919233.112e1267mwLHXX&id=572991047809&_u=t2dmg8j26111
-
 The box of launcher is just the same one, mine is 9.1*6.7*5.4cm, alternative you can by the small one 8.3*6.3*5.1cm
 
 A servo with metal gear
 
 https://detail.tmall.com/item.htm?spm=a230r.1.14.53.474c2938aJiD4v&id=38425302310&ns=1&abbucket=18&skuId=3191097167385 
-
 The elastic band like this
 
 An empty 1.25L or bigger cola bottle
@@ -32,7 +30,7 @@ An empty 1.25L or bigger cola bottle
 https://detail.tmall.com/item.htm?spm=a230r.1.14.62.1c1d31f7mQ6AdZ&id=562808075504&ns=1&abbucket=18
 The magic sticker with double-side tape like this
 
-IMG_20190507_093607.jpg 
+https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg
 
 IMG_20190507_093935.jpg 
 
