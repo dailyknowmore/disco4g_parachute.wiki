@@ -1,6 +1,7 @@
 # Servo mod for parachute
-This softmod is base on the Disco4g softmod thank Mac for his work make this possible!
-I make this servo mod for my disco parachute. 
+This softmod is base on the Disco4g softmod thank Marc for his work which make this possible!
+Actually,I hope people to do more interesting things with the extra servo on Disco and Bebop2, not only the parachute.
+**Warning : don't use parachute in the windy weather. And do the linear landing before you launch the parachute.**
 
 ### Feature and how to use:
 **The servo would trigger automatically after Disco/CHUCK shut down**, or control by the SKC2(setting + L1), or control on web http://192.168.42.1  (you can also Access via Zerotier in 4g mode, but you have to use the Zerotier IP address).
