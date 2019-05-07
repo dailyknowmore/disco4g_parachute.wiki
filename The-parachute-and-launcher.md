@@ -30,9 +30,11 @@ An empty 1.25L or bigger cola bottle
 https://detail.tmall.com/item.htm?spm=a230r.1.14.62.1c1d31f7mQ6AdZ&id=562808075504&ns=1&abbucket=18
 The magic sticker with double-side tape like this
 
-![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
 
-IMG_20190507_093935.jpg 
+
+![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
+![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093935.jpg)
+
 
 ***
 
@@ -42,10 +44,10 @@ https://www.youtube.com/watch?v=FRIKh17g6Ys
 https://www.youtube.com/watch?v=kXqH3daEgAo
 but i still recommend you to buy a tough one
 
-Image from Android 
 
+![binding point](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_100128.jpg)
 The bind point is just like this, the length to three point is 29cm,40cm,40cm(not the string length,the string should a bit longer for knot)
 
 
-IMG_20190507_101553.jpg 
+![protect the side of body](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_101553.jpg)
 Don't forget to protect the side of body from the string, use any plastic strip or carbon fiber strip
