@@ -30,7 +30,7 @@ An empty 1.25L or bigger cola bottle
 https://detail.tmall.com/item.htm?spm=a230r.1.14.62.1c1d31f7mQ6AdZ&id=562808075504&ns=1&abbucket=18
 The magic sticker with double-side tape like this
 
-https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
 
 IMG_20190507_093935.jpg 
 
