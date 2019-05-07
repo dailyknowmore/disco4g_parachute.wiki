@@ -21,6 +21,7 @@ Actually,I hope people to do more interesting things with the extra servo on Dis
 
 ### How to connect the Nodemcu, servo and batter:
  Battery connect to pin Vin and GND. Servo connect to pin D4 V3.3 and GND. So easy!!
+![Nodemcu pin](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/nodemcu_pin.png)
 
 ### How to install the software:
  1. Flash the Nodemcu with Arduino, don't forget to change the STASSID to your Disco's ssid in the file 
