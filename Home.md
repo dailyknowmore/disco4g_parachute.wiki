@@ -17,6 +17,14 @@ The servo would trigger automatically after Disco shut down, or control by the S
 ### How to connect the Nodemcu, servo and batter:
  Battery connect to pin Vin and GND. Servo connect to pin D4 V3.3 and GND. So easy!!
 
+### How to install the software:
+ 1. Flash the Nodemcu with Arduino, don't forget to change the STASSID to your Disco's ssid!
+ 2. Turn on Disco and Nodemcu, check if nodemcu connect to the Disco's hotspot. mark the Nodemcu's IP address(use an 
+    android phone to connect to Disco's hotspot, scan the IP address with APP like "network utilities". Alternative you 
+    can do this on PC with similar software)
+ 3. Fill the Nodemcu's IP to files /disco/uavpal/conf/nodemcu_ip and /skycontroller2/uavpal/conf/nodemcu_ip
+ 4. Install the mod like the common Disco4g mod
+
 At last, forgive my poor English :D
 
 
