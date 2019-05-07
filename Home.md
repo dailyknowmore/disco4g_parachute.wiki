@@ -3,7 +3,7 @@ This softmod is base on the Disco4g softmod thank Mac for his work make this pos
 I make this servo mod for my disco parachute. 
 
 ### Feature and how to use:
-The servo would trigger automatically after Disco shut down, or control by the SKC2(setting + L1), or control on web http://192.168.42.1  (you can also Access via Zerotier in 4g mode, but you have to use the Zerotier IP address).
+**The servo would trigger automatically after Disco/CHUCK shut down**, or control by the SKC2(setting + L1), or control on web http://192.168.42.1  (you can also Access via Zerotier in 4g mode, but you have to use the Zerotier IP address).
 
 ![key to trigger](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/QQ%E5%9B%BE%E7%89%8720190420225337.png)
 
