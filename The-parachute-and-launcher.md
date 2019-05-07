@@ -33,7 +33,7 @@ The magic sticker with double-side tape like this
 https://item.taobao.com/item.htm?id=521084895075&ali_refid=a3_420434_1006:1106024152:N:mrdkkwap%2BOtY4Bq5cduandsXuZYNh65z:20ac11248a680ed29d649c7ffc55b41f&ali_trackid=1_20ac11248a680ed29d649c7ffc55b41f&spm=a230r.1.1957635.2
 A single side foam sticker like this
 
-A wood strip or carbon strip in 1cm wide and 1mm thick
+A wood strip or carbon strip which 1cm in wideness and 1mm in thickness
 
 ![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
 ![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093935.jpg)
