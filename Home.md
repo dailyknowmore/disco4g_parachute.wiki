@@ -10,13 +10,13 @@ I make this servo mod for my disco parachute.
 ![web interface on 192.168.42.1](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/web_nodemcu.png)
 
 ### The hardware you need are:
- a Nodemcu(and you need Arduino to flash the Nodemcu), 
+*  a Nodemcu(and you need Arduino to flash the Nodemcu), 
 
- a servo, 
+*  a servo, 
 
- a small Li-Po batter(200mah-400mah for 1-2 hour duration, this make the parachute an independent system from disco),
- 
- a parachute and the launcher
+*  a small Li-Po batter(200mah-400mah for 1-2 hour duration, this make the parachute an independent system from disco),
+
+*  a parachute and the launcher
 
 ### How to connect the Nodemcu, servo and batter:
  Battery connect to pin Vin and GND. Servo connect to pin D4 V3.3 and GND. So easy!!
