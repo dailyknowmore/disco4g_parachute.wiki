@@ -15,4 +15,37 @@ Totally all the thing I buy is 238+105+20+15=378RMB
 
 ***
 
-9999
+For people out of China , I think they have to make the parachute and the launcher themselves.
+
+https://item.taobao.com/item.htm?spm=a1z0k.7386009.0.d4919233.112e1267mwLHXX&id=572991047809&_u=t2dmg8j26111
+The box of launcher is just the same one, mine is 9.1*6.7*5.4cm, alternative you can by the small one 8.3*6.3*5.1cm
+
+A servo with metal gear
+
+https://detail.tmall.com/item.htm?spm=a230r.1.14.53.474c2938aJiD4v&id=38425302310&ns=1&abbucket=18&skuId=3191097167385 
+The elastic band like this
+
+An empty 1.25L or bigger cola bottle
+
+https://detail.tmall.com/item.htm?spm=a230r.1.14.62.1c1d31f7mQ6AdZ&id=562808075504&ns=1&abbucket=18
+The magic sticker with double-side tape like this
+
+IMG_20190507_093607.jpg 
+
+IMG_20190507_093935.jpg 
+
+***
+
+
+For the parachute, someone post the homemade tutorial on youtube 
+https://www.youtube.com/watch?v=FRIKh17g6Ys
+https://www.youtube.com/watch?v=kXqH3daEgAo
+but i still recommend you to buy a tough one
+
+Image from Android 
+
+The bind point is just like this, the length to three point is 29cm,40cm,40cm(not the string length,the string should a bit longer for knot)
+
+
+IMG_20190507_101553.jpg 
+Don't forget to protect the side of body from the string, use any plastic strip or carbon fiber strip
