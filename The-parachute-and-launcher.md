@@ -38,10 +38,12 @@ A wood strip or carbon strip which 1cm in wideness and 1mm in thickness
 https://item.taobao.com/item.htm?spm=a230r.1.14.41.3a366492INxNvK&id=531541269468&ns=1&abbucket=18#detail
 A 200-400mah Li-Po battery like this
 
-![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
-![the launcher](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093935.jpg)
-
-
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093607.jpg)
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_093935.jpg)
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190509_100040_1.jpg)
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190509_100157.jpg)
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190509_100251.jpg)
+![](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190509_100418_1.jpg)
 ***
 
 
