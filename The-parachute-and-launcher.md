@@ -54,7 +54,7 @@ but i still recommend you to buy a tough one
 
 
 ![binding point](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_100128.jpg)
-The bind point is just like this, the length to three point is 29cm,40cm,40cm(not the string length,the string should a bit longer for knot)
+The binding point is just like this, the length to three point is 29cm,40cm,40cm(not the string length,the string should a bit longer for knot)
 
 
 ![protect the side of body](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.2_parachute/image/IMG_20190507_101553.jpg)
