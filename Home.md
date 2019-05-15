@@ -1,4 +1,7 @@
 # Servo mod for parachute
+
+[Youtube video](https://youtu.be/wShiJ0_iGWg)
+
 This softmod is base on the Disco4g softmod thank Marc for his work which make this possible!
 Actually,I hope people to do more interesting things with the extra servo on Disco and Bebop2, not only the parachute.
 
