@@ -2,6 +2,11 @@
 
 [Youtube video](https://youtu.be/wShiJ0_iGWg)
 
+here is the new update for esp32
+[video](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.3_parachute_esp32/image/VID_20200406_113737_0_COMPRESSED.mp4)
+
+
+
 This softmod is base on the Disco4g softmod thank Marc for his work which make this possible!
 Actually,I hope people to do more interesting things with the extra servo on Disco and Bebop2, not only the parachute.
 
