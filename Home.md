@@ -4,7 +4,7 @@
 
 here is the new update for esp32
 [video](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.3_parachute_esp32/image/VID_20200406_113737_0_COMPRESSED.mp4)
-
+![esp32](https://github.com/dailyknowmore/disco4g_parachute/blob/v1.3_parachute_esp32/image/IMG_20200406_114310.jpg)
 
 
 This softmod is base on the Disco4g softmod thank Marc for his work which make this possible!
